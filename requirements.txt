@@ -1,0 +1,15 @@
+python-dotenv
+langchain-core
+langchain-community
+langchain-text-splitters
+requests
+beautifulsoup4
+
+faiss-cpu
+langchain-openai
+
+networkx
+
+ddgs
+
+streamlit

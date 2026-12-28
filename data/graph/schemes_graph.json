@@ -1,0 +1,3238 @@
+{
+  "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+  "sha256": "2ae3383895d5883ad2709d43442568bffc7af8720971e06abeaa0d07c63b9911",
+  "processed_chunks": 40,
+  "nodes": [
+    {
+      "id": "scheme_ad097af9b8cc70cb",
+      "name": "Seed Multiplication Scheme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0002",
+        "chunk_0038"
+      ]
+    },
+    {
+      "id": "crop_0ea5168319c6de20",
+      "name": "Paddy",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0002",
+        "chunk_0003",
+        "chunk_0005",
+        "chunk_0010",
+        "chunk_0018",
+        "chunk_0019",
+        "chunk_0034",
+        "chunk_0035",
+        "chunk_0038",
+        "chunk_0039",
+        "chunk_0041"
+      ]
+    },
+    {
+      "id": "department_3992ab69fd243d35",
+      "name": "Department of Agriculture",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0002",
+        "chunk_0003",
+        "chunk_0023",
+        "chunk_0024",
+        "chunk_0038"
+      ]
+    },
+    {
+      "id": "implementingofficial_b15f6701723a8e56",
+      "name": "Assistant Agricultural officer",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0002",
+        "chunk_0004",
+        "chunk_0005",
+        "chunk_0006",
+        "chunk_0008",
+        "chunk_0038",
+        "chunk_0039",
+        "chunk_0040",
+        "chunk_0041",
+        "chunk_0042"
+      ]
+    },
+    {
+      "id": "eligibilityrule_2d410ea482bb9b75",
+      "name": "Farm women groups",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0002"
+      ]
+    },
+    {
+      "id": "eligibilityrule_a335ddba05369bba",
+      "name": "Farmers Interest Groups",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0002"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_1ddc36a7229faa95",
+      "name": "Paddy Premium for the production of Certified class seeds",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0002"
+      ]
+    },
+    {
+      "id": "implementingofficial_bddbba2f0d8e2f07",
+      "name": "Assistant Seed Officer",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0003",
+        "chunk_0004",
+        "chunk_0005",
+        "chunk_0006",
+        "chunk_0008",
+        "chunk_0038",
+        "chunk_0040",
+        "chunk_0041",
+        "chunk_0042"
+      ]
+    },
+    {
+      "id": "implementingofficial_5f1e788e065f2ff2",
+      "name": "Deputy Agricultural Officer",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0003",
+        "chunk_0004",
+        "chunk_0005",
+        "chunk_0006",
+        "chunk_0008",
+        "chunk_0038",
+        "chunk_0040",
+        "chunk_0041",
+        "chunk_0042"
+      ]
+    },
+    {
+      "id": "implementingofficial_9fcfb918f935d440",
+      "name": "Agricultural Officer",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0003",
+        "chunk_0004",
+        "chunk_0005",
+        "chunk_0006",
+        "chunk_0008",
+        "chunk_0038",
+        "chunk_0040",
+        "chunk_0041",
+        "chunk_0042"
+      ]
+    },
+    {
+      "id": "department_9825b44fd1758270",
+      "name": "Agricultural Extension Centres",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0003"
+      ]
+    },
+    {
+      "id": "implementingofficial_d054aa8201aadb7d",
+      "name": "Assistant Director of Agriculture",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0003",
+        "chunk_0004",
+        "chunk_0005",
+        "chunk_0006",
+        "chunk_0008",
+        "chunk_0039",
+        "chunk_0040",
+        "chunk_0041",
+        "chunk_0042"
+      ]
+    },
+    {
+      "id": "implementingofficial_510a2b8ab7780ad8",
+      "name": "Joint Director of Agriculture",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0003",
+        "chunk_0004",
+        "chunk_0005",
+        "chunk_0006",
+        "chunk_0007",
+        "chunk_0008",
+        "chunk_0039",
+        "chunk_0040",
+        "chunk_0041",
+        "chunk_0042"
+      ]
+    },
+    {
+      "id": "scheme_473887cfbf8982ea",
+      "name": "Cereals Development Programme - Paddy",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0003"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_15722fa12743139a",
+      "name": "Quality seed Distribution",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0003"
+      ]
+    },
+    {
+      "id": "eligibilityrule_ef4d66d75dfa7fc6",
+      "name": "Farmers",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0003",
+        "chunk_0015",
+        "chunk_0020",
+        "chunk_0029",
+        "chunk_0031",
+        "chunk_0032",
+        "chunk_0033",
+        "chunk_0035"
+      ]
+    },
+    {
+      "id": "eligibilityrule_e648b331ea969c19",
+      "name": "Small/Marginal women farmers",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "id": "scheme_ff2e4c0d98d9b46d",
+      "name": "System of Rice Intensification",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_053a20e9604524cc",
+      "name": "Rs 3000",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "id": "scheme_e8d43676bbc408f5",
+      "name": "Integrated Pest Management Demonstration cum Training",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "id": "department_930f2e20725e5bc1",
+      "name": "Chennai",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "id": "department_4f7162dde87a6fcf",
+      "name": "The Nilgiris",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "id": "department_e9f43ecf01f526f4",
+      "name": "Nagapattinam",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "id": "department_82fa29e4ba2901a0",
+      "name": "Tiruvarur",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "id": "department_99686d820b37fc34",
+      "name": "Sivagangai",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "id": "department_a99bd92326641066",
+      "name": "Ramanathapuram",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "id": "department_2594ac758fedc7e3",
+      "name": "Pudukkottai",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "id": "scheme_f5ee6212d914dd7c",
+      "name": "IAMWARM",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0005",
+        "chunk_0041"
+      ]
+    },
+    {
+      "id": "scheme_3a48f73f48c36f14",
+      "name": "Seed Village Scheme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0005",
+        "chunk_0041"
+      ]
+    },
+    {
+      "id": "implementingofficial_b99e4ca4c158e5ac",
+      "name": "Water Users’ Association",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0005",
+        "chunk_0041"
+      ]
+    },
+    {
+      "id": "department_66a4ef62440a693f",
+      "name": "Tamil Nadu",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0005",
+        "chunk_0015",
+        "chunk_0041"
+      ]
+    },
+    {
+      "id": "eligibilityrule_960867eb8fb6f07c",
+      "name": "All farmers",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0005"
+      ]
+    },
+    {
+      "id": "scheme_1a5582d97aa8b78d",
+      "name": "Seed Production Training",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0006",
+        "chunk_0042"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_d6f45eec503a163e",
+      "name": "Storage Bin Subsidy",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0006",
+        "chunk_0042"
+      ]
+    },
+    {
+      "id": "scheme_7e3bb56f2d3b4ddc",
+      "name": "National Food Security Mission",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "id": "crop_2ce6374897492bf3",
+      "name": "Rice",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0007",
+        "chunk_0008",
+        "chunk_0021",
+        "chunk_0022",
+        "chunk_0025",
+        "chunk_0026",
+        "chunk_0032"
+      ]
+    },
+    {
+      "id": "crop_17c5e23adc5c3dd2",
+      "name": "Hybrid Rice Seeds",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "id": "crop_939e74c8af670b37",
+      "name": "Micro Nutrients",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "id": "crop_addf79f4aa3f134c",
+      "name": "Conoweeder",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0007",
+        "chunk_0016"
+      ]
+    },
+    {
+      "id": "crop_4299971fe771b17b",
+      "name": "Plant Protection Chemicals",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "id": "crop_e655897dc25b32e7",
+      "name": "Bio-Pesticides",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "id": "department_14d0067d5c549c52",
+      "name": "District Level",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "id": "scheme_6dd8a3e0162c55f4",
+      "name": "Transplanter",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "id": "department_6b5b0a39547e53e3",
+      "name": "National Food Security Mission",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "id": "eligibilityrule_57ce33b0aa2d0385",
+      "name": "All farmers in the National Food Security Mission Rice districts",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_f3b8fecb372d91a3",
+      "name": "50% cost or Rs.70,000 whichever is less",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "id": "scheme_0657315c76f19043",
+      "name": "Agricultural Mechanisation Programme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0009"
+      ]
+    },
+    {
+      "id": "crop_e46793d411475ca0",
+      "name": "Tractor",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0009",
+        "chunk_0011"
+      ]
+    },
+    {
+      "id": "crop_b6ae2c465ef114ab",
+      "name": "Power Tiller",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0009",
+        "chunk_0012"
+      ]
+    },
+    {
+      "id": "crop_50b9fd63233ae880",
+      "name": "Self propelled Paddy Transplanter",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0009"
+      ]
+    },
+    {
+      "id": "crop_c922b796c04bca6d",
+      "name": "Self propelled paddy reaper",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0009"
+      ]
+    },
+    {
+      "id": "crop_734feb8aae8eac23",
+      "name": "Rotavator",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0009",
+        "chunk_0012"
+      ]
+    },
+    {
+      "id": "crop_b53ab52e888a9ede",
+      "name": "Cultivator",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0009",
+        "chunk_0012"
+      ]
+    },
+    {
+      "id": "crop_b834274a2699080b",
+      "name": "Disc Plough",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0009",
+        "chunk_0012"
+      ]
+    },
+    {
+      "id": "crop_3340afe8bbff853f",
+      "name": "Chisel Plough",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0009"
+      ]
+    },
+    {
+      "id": "implementingofficial_a3c8e7cfcbba6ede",
+      "name": "Assistant Executive Engineer",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0009",
+        "chunk_0010",
+        "chunk_0014",
+        "chunk_0015"
+      ]
+    },
+    {
+      "id": "implementingofficial_eaff2bbb929e4312",
+      "name": "Executive Engineer",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0009",
+        "chunk_0010",
+        "chunk_0014",
+        "chunk_0015"
+      ]
+    },
+    {
+      "id": "implementingofficial_7554ac9700f95db0",
+      "name": "Superintending Engineer",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0009",
+        "chunk_0010",
+        "chunk_0014",
+        "chunk_0015"
+      ]
+    },
+    {
+      "id": "implementingofficial_196a9d56414cb853",
+      "name": "Chief Engineer",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0009",
+        "chunk_0010",
+        "chunk_0014",
+        "chunk_0015"
+      ]
+    },
+    {
+      "id": "department_229ba993f7597c8b",
+      "name": "Agricultural Engineering Department",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0009",
+        "chunk_0010",
+        "chunk_0011",
+        "chunk_0014"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_ff707f9522c0e1c1",
+      "name": "25% of the cost of machinery / implements",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0009"
+      ]
+    },
+    {
+      "id": "scheme_086cc1c715827c09",
+      "name": "Land Development Scheme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0010"
+      ]
+    },
+    {
+      "id": "eligibilityrule_65424a8818a7b2bb",
+      "name": "Farmers of all categories",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0010"
+      ]
+    },
+    {
+      "id": "scheme_6a3fc97872e56ddd",
+      "name": "National Agriculture Development Programme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0011"
+      ]
+    },
+    {
+      "id": "crop_247e87498e8a3e9e",
+      "name": "Bulldozer",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0011"
+      ]
+    },
+    {
+      "id": "crop_aa139b7c16675f34",
+      "name": "Tractor mounted Combine Harvester",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0011"
+      ]
+    },
+    {
+      "id": "crop_a5fa92350bf012d6",
+      "name": "Class crop Tiger Combine Harvesters rubber track type",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0011"
+      ]
+    },
+    {
+      "id": "scheme_4eb0832350e2ff49",
+      "name": "Dry Land Development",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0012"
+      ]
+    },
+    {
+      "id": "crop_d0cbe50bebfe0020",
+      "name": "mini combine harvester",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0012"
+      ]
+    },
+    {
+      "id": "crop_893fa4acf8f0e609",
+      "name": "multi crop thrasher",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0012"
+      ]
+    },
+    {
+      "id": "crop_a7af532308a30d91",
+      "name": "paddy transplanter",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0012"
+      ]
+    },
+    {
+      "id": "crop_36b914f94ce1da74",
+      "name": "offset disc harrow",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0012"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_5cc21cb340d62bdf",
+      "name": "Subsidy",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0012",
+        "chunk_0023",
+        "chunk_0032",
+        "chunk_0033"
+      ]
+    },
+    {
+      "id": "scheme_5d2ca8d5d02c16a1",
+      "name": "Rain Water Harvesting and Runoff Management Programme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "scheme_9b712cbd2e86b78e",
+      "name": "NABARD assisted Rain Water Harvesting Programme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "crop_22f99bf1aebe86ab",
+      "name": "Percolation ponds",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "crop_c3f9f22f7a9c7ae4",
+      "name": "Major check dams",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "crop_548bb5cba5eded4d",
+      "name": "Medium check dams",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "crop_88ffcc447bcef5b2",
+      "name": "Minor check dams",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "crop_d73d6fd15bf64d44",
+      "name": "Farm Ponds",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "crop_9a91bafcafe4c746",
+      "name": "Unused wells",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "crop_f92c623cafcc4b05",
+      "name": "Village tanks",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "crop_9fc0bb550502b373",
+      "name": "Ooranies",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "implementingofficial_f397ea5ae954bdf0",
+      "name": "Village Development Association",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "implementingofficial_efc3af8d9b1a9bc6",
+      "name": "Watershed Association",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_a5956f3ad794c077",
+      "name": "100% grant",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "eligibilityrule_c19363f8dd54f9f9",
+      "name": "10% contribution",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "eligibilityrule_0bfe770fa0242414",
+      "name": "5% contribution for SC/ST",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "id": "scheme_0bf9dd16a0c1693d",
+      "name": "Replacement of old Pumpsets with new Pumpsets",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0014"
+      ]
+    },
+    {
+      "id": "crop_c260d37ca9745488",
+      "name": "Pumpset",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0014"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_153b4b9a7a04a539",
+      "name": "Pump Subsidy",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0015"
+      ]
+    },
+    {
+      "id": "scheme_e59749df6ece3a7c",
+      "name": "SRI Promotion",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0015"
+      ]
+    },
+    {
+      "id": "crop_7a41426f9f083eb6",
+      "name": "Electrical Pump Sets",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0015"
+      ]
+    },
+    {
+      "id": "crop_ded09d1c7d351d8e",
+      "name": "Marker",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0016"
+      ]
+    },
+    {
+      "id": "scheme_5c60f28046d30d6f",
+      "name": "Crop Insurance Scheme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0016"
+      ]
+    },
+    {
+      "id": "department_2a26554b2565be55",
+      "name": "Agriculture Department",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0016",
+        "chunk_0017",
+        "chunk_0018",
+        "chunk_0019",
+        "chunk_0021",
+        "chunk_0022"
+      ]
+    },
+    {
+      "id": "scheme_fa04315a5d4efe3c",
+      "name": "National Agricultural Insurance Scheme (NAIS)",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0017"
+      ]
+    },
+    {
+      "id": "crop_4d4c11f1b7f6712b",
+      "name": "Farmers",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0017",
+        "chunk_0027",
+        "chunk_0030"
+      ]
+    },
+    {
+      "id": "scheme_22352e3a18200030",
+      "name": "NAIS",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0018",
+        "chunk_0019"
+      ]
+    },
+    {
+      "id": "crop_623a8f60b506b3bb",
+      "name": "banana",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0018",
+        "chunk_0019"
+      ]
+    },
+    {
+      "id": "crop_1662014a9c2b7a50",
+      "name": "tapioca",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0018",
+        "chunk_0019"
+      ]
+    },
+    {
+      "id": "crop_be139214d93e584d",
+      "name": "ginger",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0018",
+        "chunk_0019"
+      ]
+    },
+    {
+      "id": "crop_a3b3f3dcfdeb3847",
+      "name": "turmeric",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0018",
+        "chunk_0019"
+      ]
+    },
+    {
+      "id": "crop_91f8e789a1fed531",
+      "name": "pineapple",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0018",
+        "chunk_0019"
+      ]
+    },
+    {
+      "id": "crop_8d38c941530de636",
+      "name": "coconut",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0018"
+      ]
+    },
+    {
+      "id": "scheme_c9a4d98adaef664e",
+      "name": "Integrated Pest Management System",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0019"
+      ]
+    },
+    {
+      "id": "eligibilityrule_95529c28020c4d45",
+      "name": "Individual",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0019",
+        "chunk_0023"
+      ]
+    },
+    {
+      "id": "eligibilityrule_1f54b6ecb430951d",
+      "name": "Community",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0019",
+        "chunk_0023"
+      ]
+    },
+    {
+      "id": "eligibilityrule_34270f538fdfc33e",
+      "name": "Other Beneficiaries",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0019"
+      ]
+    },
+    {
+      "id": "scheme_e9eee46775b4a91c",
+      "name": "Pest Surveillance Scheme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0020"
+      ]
+    },
+    {
+      "id": "department_ccbba1388dc871da",
+      "name": "Government of Kerala",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0020"
+      ]
+    },
+    {
+      "id": "crop_edabc743e93dcfb1",
+      "name": "High Yielding Varieties",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0020"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_fa68786efe65c1d1",
+      "name": "50.00 lakh",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0020"
+      ]
+    },
+    {
+      "id": "implementingofficial_c086692012081603",
+      "name": "Department of Agriculture",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0020"
+      ]
+    },
+    {
+      "id": "scheme_acd89bd909e4c31b",
+      "name": "Sustainable Development of Rice Based Farming System",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0021"
+      ]
+    },
+    {
+      "id": "implementingofficial_482630b254945a3d",
+      "name": "Kudumbasree",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0021"
+      ]
+    },
+    {
+      "id": "scheme_799bb796290e55ec",
+      "name": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0022"
+      ]
+    },
+    {
+      "id": "implementingofficial_2fc83ff1b0596670",
+      "name": "Central Government",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0022"
+      ]
+    },
+    {
+      "id": "scheme_e99cb3152beceba2",
+      "name": "Scheme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0023"
+      ]
+    },
+    {
+      "id": "crop_3c11e0183fc17fc9",
+      "name": "Agriculture",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0023",
+        "chunk_0029"
+      ]
+    },
+    {
+      "id": "eligibilityrule_bc4296a5daae5863",
+      "name": "Family",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0023"
+      ]
+    },
+    {
+      "id": "eligibilityrule_3b961ba12ab0cd3e",
+      "name": "Women",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0023"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_1be2c1bb49e8e767",
+      "name": "Material",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0023"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_87abb307e2ae146e",
+      "name": "Loan",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0023"
+      ]
+    },
+    {
+      "id": "department_4523b34d6026972e",
+      "name": "Planning Commission",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0024"
+      ]
+    },
+    {
+      "id": "department_93d6a4a429c0afa5",
+      "name": "State Planning Board",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0024"
+      ]
+    },
+    {
+      "id": "scheme_abf7c1f2fb5a0fb0",
+      "name": "Rashtriya Krishi Vikas Yojana",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0025"
+      ]
+    },
+    {
+      "id": "department_1241b7039788227c",
+      "name": "Ministry of Agriculture",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0025"
+      ]
+    },
+    {
+      "id": "scheme_f6d6efb0ed4f0f85",
+      "name": "National Agricultural Insurance Scheme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0026",
+        "chunk_0035"
+      ]
+    },
+    {
+      "id": "department_6920212869cab128",
+      "name": "Department of Agriculture and Cooperation",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0026"
+      ]
+    },
+    {
+      "id": "scheme_a926602e25733425",
+      "name": "Minikit Programme for Rice",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0026",
+        "chunk_0033"
+      ]
+    },
+    {
+      "id": "scheme_d04f6f45dee144b7",
+      "name": "Integrated Pest Management",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0027"
+      ]
+    },
+    {
+      "id": "implementingofficial_d97c318b0b8a8d5a",
+      "name": "Plant Protection Adviser",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0027"
+      ]
+    },
+    {
+      "id": "department_93cd511d25deaa22",
+      "name": "Directorate of Plant Protection, Quarantine & Storage",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0027"
+      ]
+    },
+    {
+      "id": "scheme_1716e96840c1bfe0",
+      "name": "Gramin Bhandaran Yojna",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0027"
+      ]
+    },
+    {
+      "id": "scheme_83be6fecdea28068",
+      "name": "Pledge Loan Scheme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0028"
+      ]
+    },
+    {
+      "id": "crop_8023ca755d2c4eda",
+      "name": "Agricultural Produce",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0028"
+      ]
+    },
+    {
+      "id": "implementingofficial_6d70322e7faff5ed",
+      "name": "Financial Institutions/Banks",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0028"
+      ]
+    },
+    {
+      "id": "scheme_ebc82d15c91163f8",
+      "name": "Institutional Credit Facilities",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0029"
+      ]
+    },
+    {
+      "id": "scheme_d5a917a3dd0d1200",
+      "name": "CropLoan",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0029"
+      ]
+    },
+    {
+      "id": "scheme_73d996de9c7022a0",
+      "name": "Produce Marketing Loan",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0030"
+      ]
+    },
+    {
+      "id": "scheme_299fd5ef008c4d8c",
+      "name": "Kisan Credit Card Scheme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0030"
+      ]
+    },
+    {
+      "id": "crop_0e4d0ce88ed4752a",
+      "name": "Agriculture Clients",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0030"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_d56694817e3b76ff",
+      "name": "Rs. 3000/-",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0030"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_0b17d3c918b7f446",
+      "name": "Rs. 50000",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0030"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_fbdac16a64d4b6aa",
+      "name": "Rs. 25000",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0030"
+      ]
+    },
+    {
+      "id": "scheme_525c9d457f6dd6f6",
+      "name": "Agricultural Term Loan",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "id": "crop_cf7edb0176a0a01d",
+      "name": "Farm Mechanization",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "id": "crop_23bf0838f3892295",
+      "name": "Plantation",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "id": "crop_11a93bb4926e07c4",
+      "name": "Horticulture",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "id": "crop_c4105ebf325f2e08",
+      "name": "Dairying",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "id": "crop_b86d6c901fc2b37b",
+      "name": "Poultry",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "id": "crop_66a76940281ba219",
+      "name": "Sericulture",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "id": "crop_f2bd84326b8d1cc5",
+      "name": "Dry Land Development",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "id": "crop_154f49bed3ac2378",
+      "name": "Waste Land Development",
+      "label": "Crop",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "id": "scheme_c00c55da7816744d",
+      "name": "ICDP-Rice",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0032"
+      ]
+    },
+    {
+      "id": "department_f3ebba90f7e85525",
+      "name": "Central Government",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0032"
+      ]
+    },
+    {
+      "id": "implementingofficial_3af09a9f3119ee7d",
+      "name": "Government of India",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0033"
+      ]
+    },
+    {
+      "id": "department_d7a73a53ee633ff9",
+      "name": "Department of Agriculture & Cooperation",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0033"
+      ]
+    },
+    {
+      "id": "implementingofficial_e7d3c22ccbd2621e",
+      "name": "District Agriculture Officer",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0033"
+      ]
+    },
+    {
+      "id": "scheme_32e21810623ed906",
+      "name": "Minimum Support Price Scheme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0034"
+      ]
+    },
+    {
+      "id": "implementingofficial_67e6e2d7ce66ea34",
+      "name": "Commission for Agricultural Costs and Prices",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0034"
+      ]
+    },
+    {
+      "id": "department_122011fc1cb0d3fd",
+      "name": "Government of India",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0034"
+      ]
+    },
+    {
+      "id": "department_18b1b00d27174699",
+      "name": "State Departments of Agriculture",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0034"
+      ]
+    },
+    {
+      "id": "implementingofficial_e790bf6833da5a01",
+      "name": "NAFED",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0035"
+      ]
+    },
+    {
+      "id": "implementingofficial_82974c9ac5575315",
+      "name": "General Insurance Corporation of India",
+      "label": "ImplementingOfficial",
+      "source_chunks": [
+        "chunk_0036"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_5a14321cdf6eac69",
+      "name": "50 percent subsidy",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0036"
+      ]
+    },
+    {
+      "id": "eligibilityrule_e8ad0c6c68b5c936",
+      "name": "small and marginal farmers",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0036"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_bb7ac342b41a57be",
+      "name": "Paddy Premium",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0038"
+      ]
+    },
+    {
+      "id": "scheme_5d46c64272659744",
+      "name": "Cereals Development Programme",
+      "label": "Scheme",
+      "source_chunks": [
+        "chunk_0039"
+      ]
+    },
+    {
+      "id": "department_d441c6e9812ec052",
+      "name": "Agricultural Extension Centers",
+      "label": "Department",
+      "source_chunks": [
+        "chunk_0039"
+      ]
+    },
+    {
+      "id": "eligibilityrule_ba9687ce27a6c1b6",
+      "name": "SC/ST",
+      "label": "EligibilityRule",
+      "source_chunks": [
+        "chunk_0039"
+      ]
+    },
+    {
+      "id": "subsidyorincentive_94349287ef0dcd36",
+      "name": "Rs.17,000",
+      "label": "SubsidyOrIncentive",
+      "source_chunks": [
+        "chunk_0040"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "scheme_ad097af9b8cc70cb",
+      "target": "crop_0ea5168319c6de20",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0002",
+        "chunk_0038"
+      ]
+    },
+    {
+      "source": "scheme_ad097af9b8cc70cb",
+      "target": "subsidyorincentive_1ddc36a7229faa95",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0002"
+      ]
+    },
+    {
+      "source": "scheme_ad097af9b8cc70cb",
+      "target": "eligibilityrule_2d410ea482bb9b75",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0002"
+      ]
+    },
+    {
+      "source": "scheme_ad097af9b8cc70cb",
+      "target": "eligibilityrule_a335ddba05369bba",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0002"
+      ]
+    },
+    {
+      "source": "scheme_ad097af9b8cc70cb",
+      "target": "implementingofficial_b15f6701723a8e56",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0002",
+        "chunk_0038"
+      ]
+    },
+    {
+      "source": "implementingofficial_b15f6701723a8e56",
+      "target": "department_3992ab69fd243d35",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0002",
+        "chunk_0038"
+      ]
+    },
+    {
+      "source": "scheme_473887cfbf8982ea",
+      "target": "subsidyorincentive_15722fa12743139a",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0003"
+      ]
+    },
+    {
+      "source": "subsidyorincentive_15722fa12743139a",
+      "target": "eligibilityrule_ef4d66d75dfa7fc6",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0003"
+      ]
+    },
+    {
+      "source": "scheme_473887cfbf8982ea",
+      "target": "crop_0ea5168319c6de20",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0003"
+      ]
+    },
+    {
+      "source": "department_3992ab69fd243d35",
+      "target": "implementingofficial_bddbba2f0d8e2f07",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0003"
+      ]
+    },
+    {
+      "source": "department_3992ab69fd243d35",
+      "target": "implementingofficial_5f1e788e065f2ff2",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0003"
+      ]
+    },
+    {
+      "source": "department_3992ab69fd243d35",
+      "target": "implementingofficial_9fcfb918f935d440",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0003"
+      ]
+    },
+    {
+      "source": "department_3992ab69fd243d35",
+      "target": "implementingofficial_d054aa8201aadb7d",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0003"
+      ]
+    },
+    {
+      "source": "department_3992ab69fd243d35",
+      "target": "implementingofficial_510a2b8ab7780ad8",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0003"
+      ]
+    },
+    {
+      "source": "scheme_ff2e4c0d98d9b46d",
+      "target": "subsidyorincentive_053a20e9604524cc",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "source": "scheme_ff2e4c0d98d9b46d",
+      "target": "implementingofficial_b15f6701723a8e56",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "source": "scheme_e8d43676bbc408f5",
+      "target": "implementingofficial_d054aa8201aadb7d",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "source": "scheme_e8d43676bbc408f5",
+      "target": "implementingofficial_510a2b8ab7780ad8",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0004",
+        "chunk_0040"
+      ]
+    },
+    {
+      "source": "scheme_f5ee6212d914dd7c",
+      "target": "crop_0ea5168319c6de20",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0005",
+        "chunk_0041"
+      ]
+    },
+    {
+      "source": "scheme_f5ee6212d914dd7c",
+      "target": "implementingofficial_b99e4ca4c158e5ac",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0005",
+        "chunk_0041"
+      ]
+    },
+    {
+      "source": "scheme_3a48f73f48c36f14",
+      "target": "eligibilityrule_960867eb8fb6f07c",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0005"
+      ]
+    },
+    {
+      "source": "scheme_3a48f73f48c36f14",
+      "target": "implementingofficial_b15f6701723a8e56",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0005",
+        "chunk_0041"
+      ]
+    },
+    {
+      "source": "scheme_3a48f73f48c36f14",
+      "target": "implementingofficial_bddbba2f0d8e2f07",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0005",
+        "chunk_0041"
+      ]
+    },
+    {
+      "source": "scheme_3a48f73f48c36f14",
+      "target": "implementingofficial_5f1e788e065f2ff2",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0005",
+        "chunk_0041"
+      ]
+    },
+    {
+      "source": "scheme_3a48f73f48c36f14",
+      "target": "implementingofficial_9fcfb918f935d440",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0005",
+        "chunk_0041"
+      ]
+    },
+    {
+      "source": "scheme_3a48f73f48c36f14",
+      "target": "implementingofficial_d054aa8201aadb7d",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0005",
+        "chunk_0041"
+      ]
+    },
+    {
+      "source": "scheme_3a48f73f48c36f14",
+      "target": "implementingofficial_510a2b8ab7780ad8",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0005",
+        "chunk_0041"
+      ]
+    },
+    {
+      "source": "scheme_3a48f73f48c36f14",
+      "target": "department_66a4ef62440a693f",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0005",
+        "chunk_0041"
+      ]
+    },
+    {
+      "source": "scheme_1a5582d97aa8b78d",
+      "target": "subsidyorincentive_d6f45eec503a163e",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0006",
+        "chunk_0042"
+      ]
+    },
+    {
+      "source": "implementingofficial_b15f6701723a8e56",
+      "target": "scheme_1a5582d97aa8b78d",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0006",
+        "chunk_0042"
+      ]
+    },
+    {
+      "source": "implementingofficial_d054aa8201aadb7d",
+      "target": "subsidyorincentive_d6f45eec503a163e",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0006",
+        "chunk_0042"
+      ]
+    },
+    {
+      "source": "implementingofficial_510a2b8ab7780ad8",
+      "target": "subsidyorincentive_d6f45eec503a163e",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0006",
+        "chunk_0042"
+      ]
+    },
+    {
+      "source": "scheme_7e3bb56f2d3b4ddc",
+      "target": "crop_2ce6374897492bf3",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "source": "scheme_7e3bb56f2d3b4ddc",
+      "target": "crop_17c5e23adc5c3dd2",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "source": "scheme_7e3bb56f2d3b4ddc",
+      "target": "crop_939e74c8af670b37",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "source": "scheme_7e3bb56f2d3b4ddc",
+      "target": "crop_addf79f4aa3f134c",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "source": "scheme_7e3bb56f2d3b4ddc",
+      "target": "crop_4299971fe771b17b",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "source": "scheme_7e3bb56f2d3b4ddc",
+      "target": "crop_e655897dc25b32e7",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "source": "scheme_7e3bb56f2d3b4ddc",
+      "target": "crop_17c5e23adc5c3dd2",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "source": "scheme_7e3bb56f2d3b4ddc",
+      "target": "crop_939e74c8af670b37",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "source": "scheme_7e3bb56f2d3b4ddc",
+      "target": "crop_addf79f4aa3f134c",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "source": "scheme_7e3bb56f2d3b4ddc",
+      "target": "crop_4299971fe771b17b",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "source": "scheme_7e3bb56f2d3b4ddc",
+      "target": "implementingofficial_510a2b8ab7780ad8",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "source": "implementingofficial_510a2b8ab7780ad8",
+      "target": "department_14d0067d5c549c52",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0007"
+      ]
+    },
+    {
+      "source": "scheme_6dd8a3e0162c55f4",
+      "target": "crop_2ce6374897492bf3",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "source": "scheme_6dd8a3e0162c55f4",
+      "target": "eligibilityrule_57ce33b0aa2d0385",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "source": "scheme_6dd8a3e0162c55f4",
+      "target": "subsidyorincentive_f3b8fecb372d91a3",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "source": "implementingofficial_b15f6701723a8e56",
+      "target": "scheme_6dd8a3e0162c55f4",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "source": "implementingofficial_bddbba2f0d8e2f07",
+      "target": "scheme_6dd8a3e0162c55f4",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "source": "implementingofficial_5f1e788e065f2ff2",
+      "target": "scheme_6dd8a3e0162c55f4",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "source": "implementingofficial_9fcfb918f935d440",
+      "target": "scheme_6dd8a3e0162c55f4",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "source": "implementingofficial_d054aa8201aadb7d",
+      "target": "scheme_6dd8a3e0162c55f4",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "source": "implementingofficial_510a2b8ab7780ad8",
+      "target": "scheme_6dd8a3e0162c55f4",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "source": "scheme_6dd8a3e0162c55f4",
+      "target": "department_6b5b0a39547e53e3",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0008"
+      ]
+    },
+    {
+      "source": "scheme_0657315c76f19043",
+      "target": "subsidyorincentive_ff707f9522c0e1c1",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0009"
+      ]
+    },
+    {
+      "source": "scheme_0657315c76f19043",
+      "target": "implementingofficial_a3c8e7cfcbba6ede",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0009"
+      ]
+    },
+    {
+      "source": "scheme_0657315c76f19043",
+      "target": "implementingofficial_eaff2bbb929e4312",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0009"
+      ]
+    },
+    {
+      "source": "scheme_0657315c76f19043",
+      "target": "implementingofficial_7554ac9700f95db0",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0009"
+      ]
+    },
+    {
+      "source": "scheme_0657315c76f19043",
+      "target": "implementingofficial_196a9d56414cb853",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0009"
+      ]
+    },
+    {
+      "source": "implementingofficial_a3c8e7cfcbba6ede",
+      "target": "department_229ba993f7597c8b",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0009"
+      ]
+    },
+    {
+      "source": "implementingofficial_eaff2bbb929e4312",
+      "target": "department_229ba993f7597c8b",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0009"
+      ]
+    },
+    {
+      "source": "implementingofficial_7554ac9700f95db0",
+      "target": "department_229ba993f7597c8b",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0009"
+      ]
+    },
+    {
+      "source": "implementingofficial_196a9d56414cb853",
+      "target": "department_229ba993f7597c8b",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0009",
+        "chunk_0014"
+      ]
+    },
+    {
+      "source": "scheme_086cc1c715827c09",
+      "target": "crop_0ea5168319c6de20",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0010"
+      ]
+    },
+    {
+      "source": "scheme_086cc1c715827c09",
+      "target": "department_229ba993f7597c8b",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0010"
+      ]
+    },
+    {
+      "source": "scheme_086cc1c715827c09",
+      "target": "eligibilityrule_65424a8818a7b2bb",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0010"
+      ]
+    },
+    {
+      "source": "implementingofficial_a3c8e7cfcbba6ede",
+      "target": "department_229ba993f7597c8b",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0010"
+      ]
+    },
+    {
+      "source": "implementingofficial_eaff2bbb929e4312",
+      "target": "department_229ba993f7597c8b",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0010"
+      ]
+    },
+    {
+      "source": "implementingofficial_7554ac9700f95db0",
+      "target": "department_229ba993f7597c8b",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0010"
+      ]
+    },
+    {
+      "source": "implementingofficial_196a9d56414cb853",
+      "target": "department_229ba993f7597c8b",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0010"
+      ]
+    },
+    {
+      "source": "scheme_6a3fc97872e56ddd",
+      "target": "department_229ba993f7597c8b",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0011"
+      ]
+    },
+    {
+      "source": "scheme_6a3fc97872e56ddd",
+      "target": "crop_e46793d411475ca0",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0011"
+      ]
+    },
+    {
+      "source": "scheme_6a3fc97872e56ddd",
+      "target": "crop_247e87498e8a3e9e",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0011"
+      ]
+    },
+    {
+      "source": "scheme_6a3fc97872e56ddd",
+      "target": "crop_aa139b7c16675f34",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0011"
+      ]
+    },
+    {
+      "source": "scheme_6a3fc97872e56ddd",
+      "target": "crop_a5fa92350bf012d6",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0011"
+      ]
+    },
+    {
+      "source": "scheme_4eb0832350e2ff49",
+      "target": "subsidyorincentive_5cc21cb340d62bdf",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0012"
+      ]
+    },
+    {
+      "source": "scheme_5d2ca8d5d02c16a1",
+      "target": "crop_22f99bf1aebe86ab",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_5d2ca8d5d02c16a1",
+      "target": "crop_c3f9f22f7a9c7ae4",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_5d2ca8d5d02c16a1",
+      "target": "crop_548bb5cba5eded4d",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_5d2ca8d5d02c16a1",
+      "target": "crop_88ffcc447bcef5b2",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_5d2ca8d5d02c16a1",
+      "target": "crop_d73d6fd15bf64d44",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_5d2ca8d5d02c16a1",
+      "target": "crop_9a91bafcafe4c746",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_5d2ca8d5d02c16a1",
+      "target": "crop_f92c623cafcc4b05",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_5d2ca8d5d02c16a1",
+      "target": "crop_9fc0bb550502b373",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_9b712cbd2e86b78e",
+      "target": "crop_22f99bf1aebe86ab",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_9b712cbd2e86b78e",
+      "target": "crop_c3f9f22f7a9c7ae4",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_9b712cbd2e86b78e",
+      "target": "crop_548bb5cba5eded4d",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_9b712cbd2e86b78e",
+      "target": "crop_88ffcc447bcef5b2",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_9b712cbd2e86b78e",
+      "target": "crop_d73d6fd15bf64d44",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_9b712cbd2e86b78e",
+      "target": "crop_9a91bafcafe4c746",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_9b712cbd2e86b78e",
+      "target": "crop_f92c623cafcc4b05",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_9b712cbd2e86b78e",
+      "target": "crop_9fc0bb550502b373",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_9b712cbd2e86b78e",
+      "target": "subsidyorincentive_a5956f3ad794c077",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_9b712cbd2e86b78e",
+      "target": "eligibilityrule_c19363f8dd54f9f9",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_9b712cbd2e86b78e",
+      "target": "eligibilityrule_0bfe770fa0242414",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_9b712cbd2e86b78e",
+      "target": "implementingofficial_f397ea5ae954bdf0",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_9b712cbd2e86b78e",
+      "target": "implementingofficial_efc3af8d9b1a9bc6",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0013"
+      ]
+    },
+    {
+      "source": "scheme_0bf9dd16a0c1693d",
+      "target": "crop_c260d37ca9745488",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0014"
+      ]
+    },
+    {
+      "source": "scheme_0bf9dd16a0c1693d",
+      "target": "implementingofficial_a3c8e7cfcbba6ede",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0014"
+      ]
+    },
+    {
+      "source": "scheme_0bf9dd16a0c1693d",
+      "target": "implementingofficial_eaff2bbb929e4312",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0014"
+      ]
+    },
+    {
+      "source": "scheme_0bf9dd16a0c1693d",
+      "target": "implementingofficial_7554ac9700f95db0",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0014"
+      ]
+    },
+    {
+      "source": "scheme_0bf9dd16a0c1693d",
+      "target": "implementingofficial_196a9d56414cb853",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0014"
+      ]
+    },
+    {
+      "source": "subsidyorincentive_153b4b9a7a04a539",
+      "target": "crop_7a41426f9f083eb6",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0015"
+      ]
+    },
+    {
+      "source": "scheme_e59749df6ece3a7c",
+      "target": "eligibilityrule_ef4d66d75dfa7fc6",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0015"
+      ]
+    },
+    {
+      "source": "scheme_e59749df6ece3a7c",
+      "target": "crop_7a41426f9f083eb6",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0015"
+      ]
+    },
+    {
+      "source": "scheme_e59749df6ece3a7c",
+      "target": "eligibilityrule_ef4d66d75dfa7fc6",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0015"
+      ]
+    },
+    {
+      "source": "implementingofficial_a3c8e7cfcbba6ede",
+      "target": "scheme_e59749df6ece3a7c",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0015"
+      ]
+    },
+    {
+      "source": "implementingofficial_eaff2bbb929e4312",
+      "target": "scheme_e59749df6ece3a7c",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0015"
+      ]
+    },
+    {
+      "source": "implementingofficial_7554ac9700f95db0",
+      "target": "scheme_e59749df6ece3a7c",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0015"
+      ]
+    },
+    {
+      "source": "implementingofficial_196a9d56414cb853",
+      "target": "scheme_e59749df6ece3a7c",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0015"
+      ]
+    },
+    {
+      "source": "scheme_e59749df6ece3a7c",
+      "target": "department_66a4ef62440a693f",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0015"
+      ]
+    },
+    {
+      "source": "scheme_5c60f28046d30d6f",
+      "target": "crop_addf79f4aa3f134c",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0016"
+      ]
+    },
+    {
+      "source": "scheme_5c60f28046d30d6f",
+      "target": "crop_ded09d1c7d351d8e",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0016"
+      ]
+    },
+    {
+      "source": "scheme_5c60f28046d30d6f",
+      "target": "department_2a26554b2565be55",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0016"
+      ]
+    },
+    {
+      "source": "scheme_fa04315a5d4efe3c",
+      "target": "crop_4d4c11f1b7f6712b",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0017"
+      ]
+    },
+    {
+      "source": "scheme_fa04315a5d4efe3c",
+      "target": "department_2a26554b2565be55",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0017"
+      ]
+    },
+    {
+      "source": "scheme_22352e3a18200030",
+      "target": "crop_0ea5168319c6de20",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0018",
+        "chunk_0019"
+      ]
+    },
+    {
+      "source": "scheme_22352e3a18200030",
+      "target": "crop_623a8f60b506b3bb",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0018",
+        "chunk_0019"
+      ]
+    },
+    {
+      "source": "scheme_22352e3a18200030",
+      "target": "crop_1662014a9c2b7a50",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0018",
+        "chunk_0019"
+      ]
+    },
+    {
+      "source": "scheme_22352e3a18200030",
+      "target": "crop_be139214d93e584d",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0018",
+        "chunk_0019"
+      ]
+    },
+    {
+      "source": "scheme_22352e3a18200030",
+      "target": "crop_a3b3f3dcfdeb3847",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0018",
+        "chunk_0019"
+      ]
+    },
+    {
+      "source": "scheme_22352e3a18200030",
+      "target": "crop_91f8e789a1fed531",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0018",
+        "chunk_0019"
+      ]
+    },
+    {
+      "source": "scheme_22352e3a18200030",
+      "target": "crop_8d38c941530de636",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0018"
+      ]
+    },
+    {
+      "source": "scheme_22352e3a18200030",
+      "target": "department_2a26554b2565be55",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0018"
+      ]
+    },
+    {
+      "source": "scheme_22352e3a18200030",
+      "target": "eligibilityrule_95529c28020c4d45",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0019"
+      ]
+    },
+    {
+      "source": "scheme_22352e3a18200030",
+      "target": "eligibilityrule_1f54b6ecb430951d",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0019"
+      ]
+    },
+    {
+      "source": "scheme_22352e3a18200030",
+      "target": "eligibilityrule_34270f538fdfc33e",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0019"
+      ]
+    },
+    {
+      "source": "scheme_c9a4d98adaef664e",
+      "target": "department_2a26554b2565be55",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0019"
+      ]
+    },
+    {
+      "source": "scheme_e9eee46775b4a91c",
+      "target": "crop_edabc743e93dcfb1",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0020"
+      ]
+    },
+    {
+      "source": "scheme_e9eee46775b4a91c",
+      "target": "subsidyorincentive_fa68786efe65c1d1",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0020"
+      ]
+    },
+    {
+      "source": "scheme_e9eee46775b4a91c",
+      "target": "eligibilityrule_ef4d66d75dfa7fc6",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0020"
+      ]
+    },
+    {
+      "source": "scheme_e9eee46775b4a91c",
+      "target": "implementingofficial_c086692012081603",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0020"
+      ]
+    },
+    {
+      "source": "implementingofficial_c086692012081603",
+      "target": "department_ccbba1388dc871da",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0020"
+      ]
+    },
+    {
+      "source": "scheme_acd89bd909e4c31b",
+      "target": "crop_2ce6374897492bf3",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0021"
+      ]
+    },
+    {
+      "source": "scheme_acd89bd909e4c31b",
+      "target": "department_2a26554b2565be55",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0021"
+      ]
+    },
+    {
+      "source": "scheme_acd89bd909e4c31b",
+      "target": "implementingofficial_482630b254945a3d",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0021"
+      ]
+    },
+    {
+      "source": "scheme_799bb796290e55ec",
+      "target": "crop_2ce6374897492bf3",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0022"
+      ]
+    },
+    {
+      "source": "scheme_799bb796290e55ec",
+      "target": "department_2a26554b2565be55",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0022"
+      ]
+    },
+    {
+      "source": "scheme_799bb796290e55ec",
+      "target": "implementingofficial_2fc83ff1b0596670",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0022"
+      ]
+    },
+    {
+      "source": "scheme_e99cb3152beceba2",
+      "target": "subsidyorincentive_1be2c1bb49e8e767",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0023"
+      ]
+    },
+    {
+      "source": "scheme_e99cb3152beceba2",
+      "target": "subsidyorincentive_87abb307e2ae146e",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0023"
+      ]
+    },
+    {
+      "source": "scheme_e99cb3152beceba2",
+      "target": "subsidyorincentive_5cc21cb340d62bdf",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0023"
+      ]
+    },
+    {
+      "source": "scheme_e99cb3152beceba2",
+      "target": "eligibilityrule_95529c28020c4d45",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0023"
+      ]
+    },
+    {
+      "source": "scheme_e99cb3152beceba2",
+      "target": "eligibilityrule_bc4296a5daae5863",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0023"
+      ]
+    },
+    {
+      "source": "scheme_e99cb3152beceba2",
+      "target": "eligibilityrule_1f54b6ecb430951d",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0023"
+      ]
+    },
+    {
+      "source": "scheme_e99cb3152beceba2",
+      "target": "eligibilityrule_3b961ba12ab0cd3e",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0023"
+      ]
+    },
+    {
+      "source": "scheme_e99cb3152beceba2",
+      "target": "department_3992ab69fd243d35",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0023"
+      ]
+    },
+    {
+      "source": "department_3992ab69fd243d35",
+      "target": "department_4523b34d6026972e",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0024"
+      ]
+    },
+    {
+      "source": "department_4523b34d6026972e",
+      "target": "department_93d6a4a429c0afa5",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0024"
+      ]
+    },
+    {
+      "source": "scheme_abf7c1f2fb5a0fb0",
+      "target": "crop_2ce6374897492bf3",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0025"
+      ]
+    },
+    {
+      "source": "scheme_abf7c1f2fb5a0fb0",
+      "target": "department_1241b7039788227c",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0025"
+      ]
+    },
+    {
+      "source": "scheme_f6d6efb0ed4f0f85",
+      "target": "crop_2ce6374897492bf3",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0026"
+      ]
+    },
+    {
+      "source": "scheme_f6d6efb0ed4f0f85",
+      "target": "department_6920212869cab128",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0026"
+      ]
+    },
+    {
+      "source": "scheme_a926602e25733425",
+      "target": "crop_2ce6374897492bf3",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0026"
+      ]
+    },
+    {
+      "source": "scheme_d04f6f45dee144b7",
+      "target": "implementingofficial_d97c318b0b8a8d5a",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0027"
+      ]
+    },
+    {
+      "source": "scheme_d04f6f45dee144b7",
+      "target": "department_93cd511d25deaa22",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0027"
+      ]
+    },
+    {
+      "source": "scheme_1716e96840c1bfe0",
+      "target": "implementingofficial_d97c318b0b8a8d5a",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0027"
+      ]
+    },
+    {
+      "source": "scheme_83be6fecdea28068",
+      "target": "crop_8023ca755d2c4eda",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0028"
+      ]
+    },
+    {
+      "source": "scheme_83be6fecdea28068",
+      "target": "implementingofficial_6d70322e7faff5ed",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0028"
+      ]
+    },
+    {
+      "source": "scheme_d5a917a3dd0d1200",
+      "target": "eligibilityrule_ef4d66d75dfa7fc6",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0029"
+      ]
+    },
+    {
+      "source": "scheme_d5a917a3dd0d1200",
+      "target": "crop_3c11e0183fc17fc9",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0029"
+      ]
+    },
+    {
+      "source": "scheme_73d996de9c7022a0",
+      "target": "crop_4d4c11f1b7f6712b",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0030"
+      ]
+    },
+    {
+      "source": "scheme_299fd5ef008c4d8c",
+      "target": "crop_0e4d0ce88ed4752a",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0030"
+      ]
+    },
+    {
+      "source": "scheme_299fd5ef008c4d8c",
+      "target": "crop_4d4c11f1b7f6712b",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0030"
+      ]
+    },
+    {
+      "source": "scheme_525c9d457f6dd6f6",
+      "target": "eligibilityrule_ef4d66d75dfa7fc6",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "source": "scheme_525c9d457f6dd6f6",
+      "target": "crop_cf7edb0176a0a01d",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "source": "scheme_525c9d457f6dd6f6",
+      "target": "crop_23bf0838f3892295",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "source": "scheme_525c9d457f6dd6f6",
+      "target": "crop_11a93bb4926e07c4",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "source": "scheme_525c9d457f6dd6f6",
+      "target": "crop_c4105ebf325f2e08",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "source": "scheme_525c9d457f6dd6f6",
+      "target": "crop_b86d6c901fc2b37b",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "source": "scheme_525c9d457f6dd6f6",
+      "target": "crop_66a76940281ba219",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "source": "scheme_525c9d457f6dd6f6",
+      "target": "crop_f2bd84326b8d1cc5",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "source": "scheme_525c9d457f6dd6f6",
+      "target": "crop_154f49bed3ac2378",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0031"
+      ]
+    },
+    {
+      "source": "scheme_c00c55da7816744d",
+      "target": "crop_2ce6374897492bf3",
+      "relation": "TARGETS_CROP",
+      "source_chunks": [
+        "chunk_0032"
+      ]
+    },
+    {
+      "source": "scheme_c00c55da7816744d",
+      "target": "subsidyorincentive_5cc21cb340d62bdf",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0032"
+      ]
+    },
+    {
+      "source": "scheme_c00c55da7816744d",
+      "target": "eligibilityrule_ef4d66d75dfa7fc6",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0032"
+      ]
+    },
+    {
+      "source": "scheme_c00c55da7816744d",
+      "target": "department_f3ebba90f7e85525",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0032"
+      ]
+    },
+    {
+      "source": "scheme_a926602e25733425",
+      "target": "subsidyorincentive_5cc21cb340d62bdf",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0033"
+      ]
+    },
+    {
+      "source": "scheme_a926602e25733425",
+      "target": "department_d7a73a53ee633ff9",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0033"
+      ]
+    },
+    {
+      "source": "scheme_a926602e25733425",
+      "target": "eligibilityrule_ef4d66d75dfa7fc6",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0033"
+      ]
+    },
+    {
+      "source": "scheme_a926602e25733425",
+      "target": "implementingofficial_e7d3c22ccbd2621e",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0033"
+      ]
+    },
+    {
+      "source": "scheme_a926602e25733425",
+      "target": "department_d7a73a53ee633ff9",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0033"
+      ]
+    },
+    {
+      "source": "scheme_32e21810623ed906",
+      "target": "crop_0ea5168319c6de20",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0034"
+      ]
+    },
+    {
+      "source": "scheme_32e21810623ed906",
+      "target": "implementingofficial_67e6e2d7ce66ea34",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0034"
+      ]
+    },
+    {
+      "source": "scheme_32e21810623ed906",
+      "target": "department_122011fc1cb0d3fd",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0034"
+      ]
+    },
+    {
+      "source": "scheme_32e21810623ed906",
+      "target": "department_18b1b00d27174699",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0034"
+      ]
+    },
+    {
+      "source": "scheme_f6d6efb0ed4f0f85",
+      "target": "eligibilityrule_ef4d66d75dfa7fc6",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0035"
+      ]
+    },
+    {
+      "source": "scheme_f6d6efb0ed4f0f85",
+      "target": "crop_0ea5168319c6de20",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0035"
+      ]
+    },
+    {
+      "source": "subsidyorincentive_5a14321cdf6eac69",
+      "target": "eligibilityrule_e8ad0c6c68b5c936",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0036"
+      ]
+    },
+    {
+      "source": "subsidyorincentive_5a14321cdf6eac69",
+      "target": "implementingofficial_82974c9ac5575315",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0036"
+      ]
+    },
+    {
+      "source": "scheme_ad097af9b8cc70cb",
+      "target": "subsidyorincentive_bb7ac342b41a57be",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0038"
+      ]
+    },
+    {
+      "source": "scheme_ad097af9b8cc70cb",
+      "target": "eligibilityrule_ef4d66d75dfa7fc6",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0038"
+      ]
+    },
+    {
+      "source": "scheme_ad097af9b8cc70cb",
+      "target": "implementingofficial_bddbba2f0d8e2f07",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0038"
+      ]
+    },
+    {
+      "source": "scheme_ad097af9b8cc70cb",
+      "target": "implementingofficial_5f1e788e065f2ff2",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0038"
+      ]
+    },
+    {
+      "source": "scheme_ad097af9b8cc70cb",
+      "target": "implementingofficial_9fcfb918f935d440",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0038"
+      ]
+    },
+    {
+      "source": "implementingofficial_bddbba2f0d8e2f07",
+      "target": "department_3992ab69fd243d35",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0038"
+      ]
+    },
+    {
+      "source": "implementingofficial_5f1e788e065f2ff2",
+      "target": "department_3992ab69fd243d35",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0038"
+      ]
+    },
+    {
+      "source": "implementingofficial_9fcfb918f935d440",
+      "target": "department_3992ab69fd243d35",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0038"
+      ]
+    },
+    {
+      "source": "scheme_5d46c64272659744",
+      "target": "crop_0ea5168319c6de20",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0039"
+      ]
+    },
+    {
+      "source": "scheme_5d46c64272659744",
+      "target": "eligibilityrule_960867eb8fb6f07c",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0039"
+      ]
+    },
+    {
+      "source": "scheme_5d46c64272659744",
+      "target": "eligibilityrule_e648b331ea969c19",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0039"
+      ]
+    },
+    {
+      "source": "scheme_5d46c64272659744",
+      "target": "eligibilityrule_ba9687ce27a6c1b6",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0039"
+      ]
+    },
+    {
+      "source": "scheme_5d46c64272659744",
+      "target": "implementingofficial_d054aa8201aadb7d",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0039"
+      ]
+    },
+    {
+      "source": "scheme_5d46c64272659744",
+      "target": "implementingofficial_510a2b8ab7780ad8",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0039"
+      ]
+    },
+    {
+      "source": "department_d441c6e9812ec052",
+      "target": "scheme_5d46c64272659744",
+      "relation": "PART_OF_DEPARTMENT",
+      "source_chunks": [
+        "chunk_0039"
+      ]
+    },
+    {
+      "source": "scheme_e8d43676bbc408f5",
+      "target": "subsidyorincentive_94349287ef0dcd36",
+      "relation": "PROVIDES_SUBSIDY",
+      "source_chunks": [
+        "chunk_0040"
+      ]
+    },
+    {
+      "source": "scheme_3a48f73f48c36f14",
+      "target": "eligibilityrule_ef4d66d75dfa7fc6",
+      "relation": "REQUIRES_ELIGIBILITY",
+      "source_chunks": [
+        "chunk_0041"
+      ]
+    },
+    {
+      "source": "implementingofficial_bddbba2f0d8e2f07",
+      "target": "scheme_1a5582d97aa8b78d",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0042"
+      ]
+    },
+    {
+      "source": "implementingofficial_5f1e788e065f2ff2",
+      "target": "scheme_1a5582d97aa8b78d",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0042"
+      ]
+    },
+    {
+      "source": "implementingofficial_9fcfb918f935d440",
+      "target": "scheme_1a5582d97aa8b78d",
+      "relation": "ADMINISTERED_BY",
+      "source_chunks": [
+        "chunk_0042"
+      ]
+    }
+  ]
+}

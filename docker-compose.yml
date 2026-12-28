@@ -1,0 +1,17 @@
+services:
+  tn-agri-rag:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: tn-agri-rag-ui
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      - WEB_SEARCH_PROVIDER=tavily
+      - ENABLE_WEB_FALLBACK=true
+      - WEB_FALLBACK_MAX_DISTANCE=0.80
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
