@@ -1,4 +1,3 @@
-```markdown
 # Tamil Nadu Agriculture Schemes — Hybrid RAG Chatbot
 
 A production-ready Hybrid Retrieval-Augmented Generation (RAG) chatbot for Tamil Nadu agriculture and paddy schemes. It combines **FAISS** vector search, a **NetworkX** knowledge graph (180 nodes / 223 edges), a **Tavily** REST API web-search fallback, a **Streamlit** UI, and **Docker** support.
@@ -10,27 +9,27 @@ A production-ready Hybrid Retrieval-Augmented Generation (RAG) chatbot for Tamil
 ```mermaid
 flowchart TD
     subgraph Offline["Offline Data Pipeline (Steps 1–5)"]
-        A["Step 1: TNAU Agritech Portal Scraper"] --> B["Step 2: Clean & Chunk Documents"]
-        B --> C["Step 3: Embed & Build FAISS Index"]
-        B --> D["Step 4: Extract Entities & Relations"]
-        D --> E["Step 5: Build NetworkX JSON<br/>180 Nodes / 223 Edges"]
+        A[Step 1: TNAU Agritech Portal Scraper] --> B[Step 2: Clean & Chunk Documents]
+        B --> C[Step 3: Embed & Build FAISS Index]
+        B --> D[Step 4: Extract Entities & Relations]
+        D --> E[Step 5: Build NetworkX JSON<br/>180 Nodes / 223 Edges]
     end
 
     subgraph Runtime["Runtime Hybrid RAG & UI (Steps 6–7)"]
-        U["User Query"] --> UI["Step 7: Streamlit UI<br/>step7_app.py"]
-        UI --> H["Step 6: Hybrid Retriever<br/>step6_hybrid_retriever.py"]
+        U[User Query] --> UI[Step 7: Streamlit UI<br/>step7_app.py]
+        UI --> H[Step 6: Hybrid Retriever<br/>step6_hybrid_retriever.py]
 
-        H --> VS[("FAISS Vector Store<br/>Top-K L2 Distance")]
-        H --> KG[("NetworkX Graph<br/>Keyword + 1-Hop Neighbors")]
+        H --> VS[(FAISS Vector Store<br/>Top-K L2 Distance)]
+        H --> KG[(NetworkX Graph<br/>Keyword + 1-Hop Neighbors)]
 
-        VS --> G{"Fallback Gate:<br/>best_dist > 0.80<br/>AND kg == 0?"}
+        VS --> G{Fallback Gate:<br/>best_dist > 0.80<br/>AND kg == 0?}
         KG --> G
 
-        G -- "No (In-Scope)" --> F["format_context_for_prompt<br/>UNTRUSTED_* Delimiters"]
-        G -- "Yes (Out-of-Scope)" --> TW["Tavily REST API<br/>[api.tavily.com/search](https://api.tavily.com/search)"]
+        G -- No (In-Scope) --> F[format_context_for_prompt<br/>UNTRUSTED_* Delimiters]
+        G -- Yes (Out-of-Scope) --> TW[Tavily REST API<br/>[api.tavily.com/search](https://api.tavily.com/search)]
         TW --> F
 
-        F --> LLM["ChatOpenAI<br/>Grounded Answer + Citations"]
+        F --> LLM[ChatOpenAI<br/>Grounded Answer + Citations]
         LLM --> UI
     end
 
@@ -181,5 +180,3 @@ docker compose down
   python -c "import os, requests; from dotenv import load_dotenv; load_dotenv('.env'); k = os.getenv('TAVILY_API_KEY', ''); print('key_loaded=', bool(k)); r = requests.post('[https://api.tavily.com/search](https://api.tavily.com/search)', headers={'Authorization': f'Bearer {k}'}, json={'query': 'PM-KISAN eligibility Tamil Nadu', 'search_depth': 'basic', 'max_results': 3}, timeout=15); print(r.status_code, len(r.json().get('results', [])))"
   ```
 - **`web_fallback=True` but `web_hits=0`:** Check that `WEB_SEARCH_PROVIDER=tavily` and `TAVILY_API_KEY` are set in `.env`, inspect any `Tavily HTTP 4xx` warnings in the console, and confirm external `.gov.in` URLs aren't blocked by `config.is_safe_url`.
-
-```
