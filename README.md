@@ -1,7 +1,3 @@
-That renderer is still choking on the Mermaid `flowchart` syntax (specifically `<br/>` / quoted node labels inside `subgraph` or `{...}` diamonds). The cleanest fix that works everywhere—GitHub, VS Code, Notion, and strict Markdown viewers—is replacing the Mermaid block with a plain `text` architecture diagram (or a clean `<details>` toggle if you want it collapsible).
-
-Here is the updated `README.md` with the Mermaid block removed and the diagram rendered as a safe `text` block:
-
 ```markdown
 # Tamil Nadu Agriculture Schemes — Hybrid RAG Chatbot
 
